@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgba(84, 136, 241, 0.38);
+    font-size: 14px;
+}
+
+.blocks{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    padding-bottom: 100px;
+    max-width: 1200px;
+    margin: auto;
+
+}
+.block-1, .block-2, .block-3, .block-4, .block-5 {
+    flex: 1;
+    height: 550px;
+    position: relative;
+    border-radius: 50px;
+    overflow: hidden;
+    transition: flex 0.5s ease;
+}
+.block-1:hover, .block-2:hover, .block-3:hover, .block-4:hover, .block-5:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+    transition: 0.5s ;
+}
+.active{
+    flex: 5;
+    transform: scale(1.02);
+    z-index: 5;
+}
+.img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.options{
+    position: absolute;
+    bottom: 25px;
+    left: 5px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 8px 20px;
+    border-radius: 40px;
+    white-space: nowrap;
+
+    z-index: 10;
+}
+.options .icon_img {
+    width: 80px;
+    height: 80px;
+    display: block;
+    flex-shrink: 0 ;
+    background: rgba(255, 255, 255, 0.88) no-repeat center center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.34);
+    border-radius: 50%;
+}
+
+.options .sport p{
+    margin: 0;
+    font-weight: bold;
+    font-size: 35px;
+    color: #ffffff;
+    width: 100%;
+}
+.block-1 .options .icon_img { background-image: url(./images/icon_voleyball.svg); background-size: 60%; }
+.block-2 .options .icon_img { background-image: url(./images/icon_dzudo.svg); background-size: 60%; }
+.block-3 .options .icon_img { background-image: url(./images/icon_basketball.svg); background-size: 60%; }
+.block-4 .options .icon_img { background-image: url(./images/icon_footbal.svg); background-size: 60%; }
+.block-5 .options .icon_img { background-image: url(./images/icon_cycle.svg); background-size: 60%; }
+
+
